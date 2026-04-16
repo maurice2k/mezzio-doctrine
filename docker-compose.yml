@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    working_dir: /app
+
+  test:
+    build: .
+    working_dir: /app
+    command: vendor/bin/phpunit
+
+  phpstan:
+    build: .
+    working_dir: /app
+    command: vendor/bin/phpstan analyse
